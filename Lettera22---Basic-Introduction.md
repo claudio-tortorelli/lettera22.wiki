@@ -49,7 +49,9 @@ The meaning of each option is commented out in the file itself. The online publi
 Lettera22 has two kind of options: 
 - globals, included into options.txt file
 - local, related to the specific document
-Local document options are enabled/disabled using the # character at the start of the line.
+
+Local document options are enabled/disabled using the '#' character at the start of the line.
+
 Supported local options are
 - [header]
 - [title]
