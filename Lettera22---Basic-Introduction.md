@@ -1,7 +1,7 @@
 # Short intro to Lettera22
-Lettera22 is not a normal word processing software: it forces the writer to a "rigorous" management of the document. It takes inspiration from the traditional flow of software development, where the document undergoes a transformation process that takes it from original (raw) text to final artifact, in analogy to the processing of the source code which becomes compiled binary.
+Lettera22 is not a normal word processing software: it forces the writer to a "rigorous" flow path of the document. It takes inspiration from the traditional flow of software development, where the document undergoes a transformation process that takes it from original (raw) text to final artifact, in analogy to the processing of the source code which becomes compiled binary.
 
-Sorry but it is mainly a "personal use" tool, so no sources or translated tutorial are provided at this moment (excluding this page).
+Sorry but it is mainly a "personal use" tool, so no sources or translated tutorial are provided at this moment (excluding this page and Wiki).
 
 # Hello World!
 Lettera22 can be considered a "document compiler" so, from IT practice, it is necessary to start with a Hello World! which has the dual purpose of illustrating the basic functions and verifying the correct functioning of the software.
@@ -45,10 +45,41 @@ Before starting to write, it is good to check the global options of Lettera22. T
 
 The meaning of each option is commented out in the file itself. The online publication of the contents and documents index assumes the configuration of an FTP space and a domain in the options file.
 
-# Documents
-A "docRoot" folder is predefined in the package, in which the documents managed by Lettera22 are saved, in the various development phases. In particular, the "newDoc" button creates a new document starting from the template (empty document) asking to define its name in the console window. The new document will be created in the "docRoot \ textWorks" folder and can be edited and compiled from there.
+# Options
+Lettera22 has two kind of options: 
+- globals, included into options.txt file
+- local, related to the specific document
+Local document options are enabled/disabled using the # character at the start of the line.
+Supported local options are
+- [header]
+- [title]
+- [subtitle]
+- [author]
+- [category]
+- [place]
+- [creation]
+- [showPublishDate]
+- [showRevision]
+- [showRebuildDate]
+- [showUnitNumber]
+- [abstract]
+- [noSummary]
+- [introduction]
+- [noGlobal]
+- [noProcess]
+- [dedication]
+- [start]
 
-# Syntax
-All supported syntax features are reported in every document header:
+# Documents
+A "docRoot" folder is predefined in the package, in which the documents managed by Lettera22 are saved, in the various development phases. In particular, the "newDoc" button creates a new document starting from the template (empty document) asking to define its name in the console window. The new document will be created in the "docRoot \ textWorks" folder and can be edited and parsed from there. Further steps are 
+- the "compiling" to final artifact file (e.g. HTML) to "pre_publish" folder 
+- the "linking" against other documents (and to website) to "published" folder, where old documents versions too are stored.
+Document body's text starts after [start] tag and must include at least a structure element (::<section name>).
+Each sub or parent sections are created inserting 0 or more tab space at the start of the line.
+
+## # Document Syntax 
+All supported syntax elements are reported in every document header:
 
 ![](https://www.claudiotortorelli.it/helloworld/36.jpg)
+
+No customizations are allowed to style and formats.
