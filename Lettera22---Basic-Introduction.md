@@ -1,7 +1,7 @@
 # Short intro to Lettera22
 Lettera22 is not a normal word processing software: it forces the writer to a "rigorous" flow path of the document. It takes inspiration from the traditional flow of software development, where the document undergoes a transformation process that takes it from original (raw) text to final artifact, in analogy to the processing of the source code which becomes compiled binary.
 
-Sorry but it is mainly a "personal use" tool, so no sources or translated tutorial are provided at this moment (excluding this page and Wiki).
+Sorry but it is mainly a "personal use" tool, so no sources or translated tutorial are provided at this moment (excluding this Wiki page).
 
 # Hello World!
 Lettera22 can be considered a "document compiler" so, from IT practice, it is necessary to start with a Hello World! which has the dual purpose of illustrating the basic functions and verifying the correct functioning of the software.
